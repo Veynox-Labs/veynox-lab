@@ -64,13 +64,6 @@ export default function Footer() {
             <ul className="space-y-4 text-sm">
               <li>
                 <Link
-                  href="#portfolio"
-                  className="text-text-secondary hover:text-brand-electric transition-colors">
-                  Featured Work
-                </Link>
-              </li>
-              <li>
-                <Link
                   href="#process"
                   className="text-text-secondary hover:text-brand-electric transition-colors">
                   Our Process
@@ -81,13 +74,6 @@ export default function Footer() {
                   href="#why-us"
                   className="text-text-secondary hover:text-brand-electric transition-colors">
                   Why Choose Us
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="#testimonials"
-                  className="text-text-secondary hover:text-brand-electric transition-colors">
-                  Testimonials
                 </Link>
               </li>
             </ul>

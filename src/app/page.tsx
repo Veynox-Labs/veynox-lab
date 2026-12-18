@@ -1,10 +1,8 @@
 import Navbar from "@/components/navbar/Navbar";
 import HeroSection from "@/components/hero/HeroSection";
 import ServicesSection from "@/components/services/ServicesSection";
-import PortfolioSection from "@/components/portfolio/PortfolioSection";
 import ProcessSection from "@/components/process/ProcessSection";
 import WhyChooseUsSection from "@/components/features/WhyChooseUsSection";
-import TestimonialsSection from "@/components/testimonials/TestimonialsSection";
 import CTASection from "@/components/cta/CTASection";
 import Footer from "@/components/footer/Footer";
 
@@ -14,10 +12,8 @@ export default function Home() {
       <Navbar />
       <HeroSection />
       <ServicesSection />
-      <PortfolioSection />
       <ProcessSection />
       <WhyChooseUsSection />
-      <TestimonialsSection />
       <CTASection />
       <Footer />
     </main>

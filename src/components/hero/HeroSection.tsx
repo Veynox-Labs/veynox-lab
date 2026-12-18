@@ -10,6 +10,7 @@ import {
   Sparkles,
 } from "lucide-react";
 import Image from "next/image";
+import { BOOK_CONSULTATION_URL, START_PROJECT_URL } from "@/lib/contact";
 import TechWaterfall from "./TechWaterfall";
 
 export default function HeroSection() {
@@ -67,12 +68,20 @@ export default function HeroSection() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.3 }}
           className="flex flex-col sm:flex-row items-center justify-center gap-4">
-          <button className="cursor-pointer w-full sm:w-auto px-8 py-4 rounded-full bg-white text-bg-main font-semibold hover:bg-gray-100 transition-colors flex items-center justify-center gap-2">
+          <a
+            href={START_PROJECT_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="cursor-pointer w-full sm:w-auto px-8 py-4 rounded-full bg-white text-bg-main font-semibold hover:bg-gray-100 transition-colors flex items-center justify-center gap-2">
             Start Your Project <ArrowRight size={18} />
-          </button>
-          <button className="cursor-pointer w-full sm:w-auto px-8 py-4 rounded-full bg-white/5 text-white font-semibold hover:bg-white/10 transition-colors border border-white/10 backdrop-blur-md flex items-center justify-center gap-2">
+          </a>
+          <a
+            href={BOOK_CONSULTATION_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="cursor-pointer w-full sm:w-auto px-8 py-4 rounded-full bg-white/5 text-white font-semibold hover:bg-white/10 transition-colors border border-white/10 backdrop-blur-md flex items-center justify-center gap-2">
             Book a Consultation
-          </button>
+          </a>
         </motion.div>
       </div>
 

@@ -8,7 +8,6 @@ import { motion, AnimatePresence } from "framer-motion";
 
 const navLinks = [
   { name: "Services", href: "#services" },
-  { name: "Portfolio", href: "#portfolio" },
   { name: "Process", href: "#process" },
   { name: "Why Us", href: "#why-us" },
 ];
@@ -100,6 +99,7 @@ export default function Navbar() {
               <div className="h-px bg-white/10 my-2" />
               <Link
                 href="#contact"
+                onClick={() => setMobileMenuOpen(false)}
                 className="text-center px-5 py-2.5 rounded-full bg-linear-to-r from-brand-electric to-brand-neon text-white font-medium">
                 Start Your Project
               </Link>
